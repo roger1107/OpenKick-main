@@ -1,0 +1,6 @@
+
+
+<full-backup-content>
+    <exclude domain="sharedpref" path="openkick_session.xml" />
+
+</full-backup-content>
